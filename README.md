@@ -2,6 +2,9 @@
 
 A new Flutter project.
 
+
+<img width="287" height="612" alt="image" src="https://github.com/user-attachments/assets/ca0aa9f6-33c4-4431-a152-074dd81251ce" />
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
